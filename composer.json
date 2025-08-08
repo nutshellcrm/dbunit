@@ -20,9 +20,9 @@
         "issues": "https://github.com/sebastianbergmann/dbunit/issues"
     },
     "require": {
-        "php": "^7.1",
+        "php": "^7.1|^8.0",
         "phpunit/phpunit": "^7.0|^8.0",
-        "symfony/yaml": "^3.0 || ^4.0",
+        "symfony/yaml": "*",
         "ext-pdo": "*",
         "ext-simplexml": "*"
     },
